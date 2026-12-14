@@ -18,8 +18,7 @@ EQ1赤道仪广泛应用于不同品牌的入门级别望远镜套装，基本�
 
 2️⃣蜗轮蜗杆由于是打印的缘故精度不很高，但是应付一下还是可以的。对于没钱的星友来说做短时间深空摄影还不错。
 
-3️⃣我已经尽力给改装方案弄出来，加上EQ1这个赤道仪虽然便宜但底子不好，再怎么改装也比不上正规的谐波/传统德式赤道仪；喷子受不了落差自己攒钱买正经的去，别把气撒我身上，没钱没实力升级赤道仪时我给你这条路子不感谢我还骂我，缺德🙄：还有那些用我的东西做成品哄抬价格卖给小白的，但凡我看到就祝一句全家滚木（比如说下图这个🔻🔻🔻🔻）。小白攒那么久钱被你们这种奸商全赚去了，良心狗吃了？我弄了这么久的东西被你不费吹灰之力就变成自己的财路，真该死！🙄
-<img width="1941" height="992" alt="Screenshot 2026-12-13 142008" src="https://github.com/user-attachments/assets/81deb2f4-92fa-4a2f-9cd1-e60d81767787" />
+3️⃣我已经尽力给改装方案弄出来，加上EQ1这个赤道仪虽然便宜但底子不好，再怎么改装也比不上正规的谐波/传统德式赤道仪
 
 # 声明：
 This project is open-source for PERSONAL and EDUCATIONAL use only.
@@ -28,6 +27,8 @@ This project is open-source for PERSONAL and EDUCATIONAL use only.
 Unfortunately, it has come to my attention that some individuals are downloading these open-source files and selling the printed/machined parts on commercial platforms (like Xianyu/Taobao) for personal profit without any modifications or permissions.
 
 (遗憾的是，我注意到有人正在下载这些开源文件，并在二手/电商平台上直接销售打印/加工的零件以牟取私利，且未做任何修改或未获授权。)
+
+<img width="1941" height="992" alt="Screenshot 2026-12-13 142008" src="https://github.com/user-attachments/assets/81deb2f4-92fa-4a2f-9cd1-e60d81767787" />
 
 I spend hundreds of hours designing, prototyping, and testing these parts to give back to the community. Profiting directly from my free work without contributing back is extremely disrespectful and violates the spirit of open-source.
 
